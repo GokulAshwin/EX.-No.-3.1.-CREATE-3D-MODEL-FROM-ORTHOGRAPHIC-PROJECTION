@@ -1,46 +1,86 @@
-# EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+# EX. No. 3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
 
 ## AIM:
-To create a 3D model from given orthographic projection.
+To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## REQUIREMENTS:
 1. Autodesk fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16GB of RAM (integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. First, Create Sketch option and select the Top Plane.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+2. Draw the required U-shaped design using the line tool.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Give the length as 52 mm, thickness as 11 mm, and inner gap as 18 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+<img width="681" height="541" alt="image_01" src="https://github.com/user-attachments/assets/94814422-04f5-4ad5-b275-1ade985c2b90" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4. Once the drawing is completed, click on Finish Sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+5. Select the Extrude option.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+6. Give a height of 32 mm to the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+7. Get the basic 3D shape.
 
-7.	Use extrude option to convert 3D model from sketch
+<img width="726" height="627" alt="image_02" src="https://github.com/user-attachments/assets/27939954-f872-4edd-ad0a-306682ff8e3e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+8. Now, select the Fillet tool from the Modify menu.
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+9. Hold the Shift key and select the four required edges.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+<img width="610" height="545" alt="image_03" src="https://github.com/user-attachments/assets/b0c83975-e44b-46d7-9483-e29e0c9aa9cb" />
+
+
+10. Set the fillet radius to 16 mm and apply it to get rounded edges.
+
+<img width="600" height="515" alt="image_04" src="https://github.com/user-attachments/assets/23647093-ff07-41f5-8b05-9a8243473bc6" />
+
+
+11. Select the centre of the rounded portion and create a new sketch.
+
+12. Draw a circle with a diameter of 16 mm.
+
+<img width="512" height="361" alt="image_05" src="https://github.com/user-attachments/assets/4d125a7c-fa5d-427d-9d49-0c442538819c" />
+
+
+Finish the sketch and use the Cut option to make a hole in the model.
+
+13. Next, select the end face of the extended portion and start another sketch.
+
+<img width="626" height="588" alt="image_06" src="https://github.com/user-attachments/assets/00fdf648-4e8e-4890-826e-102116d9ed56" />
+
+
+14. Draw a circle of 18 mm diameter at the centre of the face.
+
+15. Click on Finish Sketch after completing the circle.
+
+16. Select the circular profile and choose the Extrude option.
+
+17. Set the extrusion distance to 32 mm.
+
+<img width="725" height="542" alt="image_07" src="https://github.com/user-attachments/assets/253f0a14-51fc-44f6-97cd-a6d592d40537" />
+
+
+18. Select the Join option so that the new cylindrical part connects with the main body.
+
+19. Click OK to finish the operation.
+
+## SKETCHES:
+
+<img width="727" height="520" alt="image_08" src="https://github.com/user-attachments/assets/ac6862d4-6fc0-4090-8954-d83436813e31" />
+
 
 ## OUTPUT:
 
+<img width="987" height="702" alt="image_09" src="https://github.com/user-attachments/assets/85199dd1-c089-4d30-b128-915b651f3211" />
+
+<img width="1581" height="455" alt="image_10" src="https://github.com/user-attachments/assets/5db218c5-4ab6-498e-8f73-4ccf7875c8cc" />
+
+
 ## RESULT:
-Thus, 3D model is created from orthographic projection.
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
